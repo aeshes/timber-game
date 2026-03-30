@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Timber.vcxproj" />
+  <Project Path="Timber.vcxproj" Id="6e88b2aa-9101-4ad7-9c39-0acdeb7494b4" />
 </Solution>
